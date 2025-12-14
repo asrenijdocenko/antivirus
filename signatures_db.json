@@ -1,0 +1,30 @@
+{
+  "aa539315ffff9f95125fbf489aeb6f71": {
+    "name": "Test Malware (Educational)",
+    "description": "Тестовый вредоносный файл для проверки работы антивируса. Безопасен для использования.",
+    "md5": "aa539315ffff9f95125fbf489aeb6f71",
+    "sha256": "7a03ecc5face6417bfe53df645220986f9d2b5e12a7b4e0d10f5b4b1c7a9d514",
+    "file_size": 280
+  },
+  "ac66e5a733ef549a59b012951834c037": {
+    "name": "Test Virus #1",
+    "description": "Первый тестовый вирус",
+    "md5": "ac66e5a733ef549a59b012951834c037",
+    "sha256": "48a6ab6fdc9a45ce7c51f19082bc19a9f770c015b750768c39f31ad5c8696aeb",
+    "file_size": 46
+  },
+  "78a5b8d0a681b1c9b7156e42039d9ab1": {
+    "name": "Test Suspicious Script",
+    "description": "Тестовый подозрительный скрипт",
+    "md5": "78a5b8d0a681b1c9b7156e42039d9ab1",
+    "sha256": "2be014ea8d1a2ac1048463fbc50323b30b32a6fc3635e53da80956c0b430b188",
+    "file_size": 43
+  },
+  "bc7df9ff735b242f8d70b0d23bd5eaae": {
+    "name": "Test Malware DLL",
+    "description": "Тестовая вредоносная библиотека",
+    "md5": "bc7df9ff735b242f8d70b0d23bd5eaae",
+    "sha256": "aa1f4dd5b3d40fb21885047f9e9b6ea5d5d91bea14542ff07502a33b32f0bcda",
+    "file_size": 35
+  }
+}

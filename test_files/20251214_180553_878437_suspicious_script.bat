@@ -1,0 +1,1 @@
+SUSPICIOUS SCRIPT - Test file for antivirus

@@ -1,0 +1,15 @@
+{
+  "20251214_182317_285546_20251214_180553_878784_malware.dll": {
+    "original_path": "/Users/arsenijdocenko/dev/antivirus/test_files/20251214_180553_878784_malware.dll",
+    "quarantine_path": "/Users/arsenijdocenko/dev/antivirus/quarantine/20251214_182317_285546_20251214_180553_878784_malware.dll",
+    "quarantine_date": "2025-12-14T18:23:17.286018",
+    "threat_info": {
+      "name": "Test Malware DLL",
+      "description": "Тестовая вредоносная библиотека",
+      "md5": "bc7df9ff735b242f8d70b0d23bd5eaae",
+      "sha256": "aa1f4dd5b3d40fb21885047f9e9b6ea5d5d91bea14542ff07502a33b32f0bcda",
+      "file_size": 35
+    },
+    "file_size": 35
+  }
+}

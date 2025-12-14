@@ -1,0 +1,11 @@
+# Требования для антивируса
+# Все необходимые библиотеки входят в стандартную поставку Python 3.6+
+# tkinter обычно входит в стандартную установку Python на большинстве систем
+
+# Для macOS может потребоваться установка tkinter отдельно:
+# brew install python-tk
+
+# Для Linux (Ubuntu/Debian):
+# sudo apt-get install python3-tk
+
+# Для Windows tkinter обычно уже установлен
